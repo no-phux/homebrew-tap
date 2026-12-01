@@ -34,6 +34,6 @@ jobs:
   #     - name: Check generated phux packages
   #       run: |
   #         bash .github/scripts/check-phux-formula.sh
-  #         bash .github/scripts/test/desktop-cask.sh
+  #         bash .github/scripts/test/rune-cask.sh
   #     - name: Run Homebrew tap checks
   #       run: brew test-bot --only-tap-syntax
