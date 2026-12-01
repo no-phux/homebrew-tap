@@ -8,9 +8,9 @@
 # Usage: select-tools.sh <dispatch-event-action> <dispatch-payload-tool> <manual-input-tool>
 #
 #   phux-release  ""            ""             -> just phux
-#   tap-release   phux-desktop  ""             -> just phux-desktop
+#   tap-release   phux-rune     ""             -> just phux-rune
 #   tap-release   ""            ""             -> everything
-#   ""            ""            phux-desktop   -> just phux-desktop
+#   ""            ""            phux-rune   -> just phux-rune
 #   ""            ""            ""             -> everything (schedule)
 #
 # An unrecognised tool is an error: quietly updating everything because a name
