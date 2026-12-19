@@ -1,7 +1,7 @@
 # Generated from tools/phux-rune.json. Do not edit by hand.
 cask "phux-rune" do
-  version "0.1.97"
-  sha256 "a80e6966aedad776ea8f7e08d8b0e2af50d05b38ee58ca7e1403ea20d9666509"
+  version "0.1.98"
+  sha256 "4e191e12b3df26513b20cb331fe073f45768e4c8cce862b2573ebe5882cd61b6"
 
   url "https://github.com/no-phux/phux/releases/download/rune-v#{version}/phux-rune-#{version}-macos-arm64.dmg"
   name "Phux Rune"
