@@ -3,8 +3,8 @@
 class Phux < Formula
   desc "Libghostty-backed terminal control plane (not tmux)"
   homepage "https://github.com/no-phux/phux"
-  url "https://github.com/no-phux/phux/releases/download/v0.186.0/phux-v0.186.0-aarch64-apple-darwin.tar.gz"
-  sha256 "b85512251a9915c9d951bd8803ea29d62ee4ac43f72767f0155d66489d0b41a8"
+  url "https://github.com/no-phux/phux/releases/download/v0.187.0/phux-v0.187.0-aarch64-apple-darwin.tar.gz"
+  sha256 "f0f828c5e4c96817a104c291617bdc67718b276f29425b308a790f9714fdf485"
   license "Apache-2.0"
 
   livecheck do
@@ -18,12 +18,12 @@ class Phux < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/no-phux/phux/releases/download/v0.186.0/phux-v0.186.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c21793f5a26a00dc6f2efdaaa76b2413c202b97ab5f040915e36017f61d75fd0"
+      url "https://github.com/no-phux/phux/releases/download/v0.187.0/phux-v0.187.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "12fe283b13a5aa4261b26b9580f540f9c404caeaa2198f1997ea16531529549a"
     end
     on_arm do
-      url "https://github.com/no-phux/phux/releases/download/v0.186.0/phux-v0.186.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "91d29159e7e5bab8d39688f777c5239f172ba1e348411fe28ba1194838ca022d"
+      url "https://github.com/no-phux/phux/releases/download/v0.187.0/phux-v0.187.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "057bc4a50864de5682c53e6d09a67d227331551f8999a2a20c042126897b2f03"
     end
   end
 
