@@ -75,18 +75,6 @@ expect_fail "an unverifiable sidecar is fatal" tools/zzz-neg.json "no verifiable
 expect_pass "a real release with matching sidecars passes" tools/phux.json
 expect_pass "a pinned release with matching sidecars passes" tools/phux.json v0.27.1
 
-# Rune must follow its own stable channel, not the CLI GitHub Latest flag.
-expect_pass "a pinned Rune DMG with matching sidecar passes" tools/phux-rune.json rune-v0.1.72
-if bash .github/scripts/resolve-release.sh tools/phux-rune.json "$work/rune-latest" > "$work/rune.env" &&
-	grep -qE '^TAG=rune-v[0-9]+\.[0-9]+\.[0-9]+$' "$work/rune.env"; then
-	echo "ok   Rune latest selects the independent component tag"
-else
-	echo "FAIL Rune latest did not resolve a verified rune-v release"; FAILED=1
-fi
-if bash .github/scripts/resolve-release.sh tools/phux-rune.json "$work/wrong-channel" v0.113.1 >/dev/null 2>&1; then
-	echo "FAIL Rune accepted a CLI release tag"; FAILED=1
-else
-	echo "ok   Rune refuses a CLI release tag"
-fi
+expect_pass "a pinned desktop app with a matching sidecar passes" tools/phux-app.json v2.0.4
 
 exit "$FAILED"

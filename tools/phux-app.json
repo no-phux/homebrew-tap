@@ -1,0 +1,10 @@
+{
+	"tool": "phux-app",
+	"repo": "no-phux/phux",
+	"path": "Casks/phux.rb",
+	"message": "Brew cask update for the Phux app",
+	"comment": "The desktop app, released with the CLI under the same tag. The app is Developer ID signed and notarized. Verify the downloaded archive against its release-side SHA-256 sidecar.",
+	"assets": {
+		"MAC": { "name": "phux-desktop-{tag}-aarch64-apple-darwin.tar.gz", "sidecar": true }
+	}
+}

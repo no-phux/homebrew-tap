@@ -1,4 +1,6 @@
 {
-  "phux-cockpit": "phux-rune",
-  "phux-desktop": "phux-rune"
+  "phux-blood": "phux",
+  "phux-cockpit": "phux",
+  "phux-desktop": "phux",
+  "phux-rune": "phux"
 }

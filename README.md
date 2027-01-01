@@ -4,44 +4,37 @@ Official Homebrew tap for [phux](https://github.com/no-phux/phux): terminals
 as objects on a wire.
 
 ```sh
-brew install no-phux/tap/phux
-brew install --cask no-phux/tap/phux-rune
+brew install no-phux/tap/phux          # the command line
+brew install --cask no-phux/tap/phux   # the desktop app, with the command line
 ```
 
-On Homebrew 6 and later, `brew install no-phux/tap/phux` trusts only the
-`phux` formula, and `brew install --cask no-phux/tap/phux-rune` trusts
-only the `phux-rune` cask. Short names need `brew trust --formula` or
-`brew trust --cask` first:
+On Homebrew 6 and later, these trust only the package that you name. Short
+names need `brew trust` first:
 
 ```sh
 brew trust --formula no-phux/tap/phux
 brew install phux
-brew trust --cask no-phux/tap/phux-rune
-brew install --cask phux-rune
+brew trust --cask no-phux/tap/phux
+brew install --cask phux
 ```
 
 | Package | What |
 |---|---|
-| [`phux`](Formula/phux.rb) | Libghostty-backed terminal control plane (macOS arm64, Linux arm64/x64) |
-| [`phux-rune`](Casks/phux-rune.rb) | Phux Rune, the desktop app, from the signed, notarized DMG (Apple Silicon, macOS 14+) |
+| [`phux`](Formula/phux.rb), a formula | The command line and server (macOS arm64, Linux arm64/x64) |
+| [`phux`](Casks/phux.rb), a cask | Phux, the desktop app, signed and notarized (Apple Silicon, macOS 14.4+) |
 
-The CLI and Rune follow independent stable release channels. Both are
-rediscovered automatically every fifteen minutes; no upstream tap token is
-needed. GitHub may delay scheduled runs.
+Both come out together, under the same version, and `brew upgrade` brings both.
+New releases are found every fifteen minutes; no upstream tap token is needed.
+GitHub may delay scheduled runs.
 
-## Moving from Phux Desktop, Cockpit or `phall1/tap`
+## Moving from an older desktop app or `phall1/tap`
 
-The GPUI desktop app and Cockpit are retired. `phux-rune` replaces the old
-`phux-desktop` and `phux-cockpit` casks; Homebrew's cask rename metadata
-migrates existing installations on upgrade. To switch explicitly:
+There is one desktop app now, called Phux. The older casks `phux-rune`,
+`phux-blood`, `phux-desktop` and `phux-cockpit` are its former names, and
+Homebrew moves you over at the next `brew upgrade --greedy`.
 
-```sh
-brew uninstall --cask phux-desktop
-brew install --cask no-phux/tap/phux-rune
-```
-
-Rune updates itself in place, so `brew upgrade` leaves it alone unless you
-pass `--greedy`.
+If an older Phux is in `/Applications` and did not come from Homebrew, move it
+to the Trash first, then install the cask.
 
 If you still use `phall1/tap`, reinstall the CLI from its canonical name:
 

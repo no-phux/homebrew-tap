@@ -1,14 +1,14 @@
 name: Update packages
 
 # One workflow refreshes every manifest in tools/. Dispatches are optional:
-# scheduled discovery tracks the CLI and Rune release channels independently.
+# scheduled discovery finds new releases of phux.
 
 on:
   repository_dispatch:
     types:
       - tap-release
       - phux-release
-      - phux-rune-release
+      - phux-app-release
   workflow_dispatch:
     inputs:
       tool:
