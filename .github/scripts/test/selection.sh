@@ -23,7 +23,7 @@ check() {
 
 # The named events are retained while source release automation moves to the
 # generic dispatch. A misspelled package must fail rather than updating both.
-check "legacy per-tool dispatch (phux)"          '{"tool":["phux"]}'         phux-release "" ""
+check "a phux release has the CLI and the app"   '{"tool":["phux","phux-app"]}' phux-release "" ""
 check "app per-tool dispatch"                    '{"tool":["phux-app"]}'     phux-app-release "" ""
 check "generic dispatch with a payload"          '{"tool":["phux"]}'         tap-release phux ""
 check "generic dispatch with no payload"         "$ALL"                      tap-release "" ""

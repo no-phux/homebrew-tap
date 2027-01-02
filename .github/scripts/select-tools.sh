@@ -7,7 +7,7 @@
 #
 # Usage: select-tools.sh <dispatch-event-action> <dispatch-payload-tool> <manual-input-tool>
 #
-#   phux-release  ""            ""             -> just phux
+#   phux-release  ""            ""             -> everything: one release has the CLI and the app
 #   tap-release   phux-app      ""             -> just phux-app
 #   tap-release   ""            ""             -> everything
 #   ""            ""            phux-app    -> just phux-app
@@ -31,6 +31,7 @@ all="$(find tools -maxdepth 1 -name '*.json' -exec basename {} .json \; | sort)"
 wanted=""
 case "$action" in
 	tap-release) wanted="$payload_tool" ;;
+	phux-release) ;;
 	*-release) wanted="${action%-release}" ;;
 esac
 [[ -n "$wanted" ]] || wanted="$input_tool"
