@@ -1,7 +1,7 @@
 # Generated from tools/phux-app.json. Do not edit by hand.
 cask "phux" do
-  version "2.0.4"
-  sha256 "8a8990a3c61b0511dfec657d613f0b9abfd53c8a55df50ffc4c412f72db8617f"
+  version "2.1.0"
+  sha256 "bd06ffca02ff3073774e9c19494a6dc7562128849e12efca0e14c2ced37042dc"
 
   url "https://github.com/no-phux/phux/releases/download/v#{version}/phux-desktop-v#{version}-aarch64-apple-darwin.tar.gz"
   name "Phux"
